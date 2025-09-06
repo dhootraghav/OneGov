@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Citizen - Documents</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+        :root {
+            --background: #F8FAFC;
+            --foreground: #0F172A;
+            --card: #FFFFFF;
+            --card-foreground: #0F172A;
+            --popover: #FFFFFF;
+            --popover-foreground: #0F172A;
+            --primary: #2563EB;
+            --primary-foreground: #F8FAFC;
+            --secondary: #F1F5F9;
+            --secondary-foreground: #0F172A;
+            --muted: #F1F5F9;
+            --muted-foreground: #64748B;
+            --accent: #F1F5F9;
+            --accent-foreground: #0F172A;
+            --destructive: #EF4444;
+            --destructive-foreground: #F8FAFC;
+            --border: #E2E8F0;
+            --input: #E2E8F0;
+            --ring: #3B82F6;
+        }
+        .dark {
+            --background: #020617;
+            --foreground: #F8FAFC;
+            --card: #0F172A;
+            --card-foreground: #F8FAFC;
+            --popover: #020617;
+            --popover-foreground: #F8FAFC;
+            --primary: #3B82F6;
+            --primary-foreground: #F8FAFC;
+            --secondary: #1E293B;
+            --secondary-foreground: #F8FAFC;
+            --muted: #1E293B;
+            --muted-foreground: #94A3B8;
+            --accent: #1E293B;
+            --accent-foreground: #F8FAFC;
+            --destructive: #7F1D1D;
+            --destructive-foreground: #F8FAFC;
+            --border: #1E293B;
+            --input: #1E293B;
+            --ring: #3B82F6;
+        }
+    </style>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-[var(--background)]" style='font-family: "Spline Sans", sans-serif;'>
+<div class="relative flex size-full min-h-screen flex-col justify-between group/design-root overflow-x-hidden">
+<div class="flex-grow">
+<header class="sticky top-0 z-10 bg-[var(--background)]/80 backdrop-blur-sm">
+<div class="flex items-center p-4">
+<button class="flex size-10 shrink-0 items-center justify-center rounded-full text-[var(--foreground)]">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="flex-1 text-center text-xl font-bold tracking-tight text-[var(--foreground)] pr-10">Documents</h1>
+</div>
+</header>
+<main class="p-4 space-y-4">
+<div class="space-y-2">
+<h2 class="text-lg font-semibold text-[var(--foreground)] px-2">My Documents</h2>
+<p class="text-sm text-[var(--muted-foreground)] px-2">Your documents are automatically fetched and kept up-to-date.</p>
+</div>
+<div class="bg-[var(--card)] rounded-xl shadow-sm border border-[var(--border)] p-4">
+<div class="flex items-start gap-4">
+<div class="flex-1 space-y-3">
+<div class="space-y-1">
+<p class="text-xs font-medium text-[var(--muted-foreground)]">Issued by UIDAI</p>
+<p class="text-base font-bold text-[var(--card-foreground)]">Aadhaar Card</p>
+<p class="text-xs text-[var(--muted-foreground)]">Issued on 2022-05-15</p>
+</div>
+<button class="flex items-center justify-center rounded-full bg-[var(--primary)] text-[var(--primary-foreground)] h-10 px-6 text-sm font-medium">
+<span>View</span>
+</button>
+</div>
+<div class="w-24 h-16 bg-cover bg-center rounded-lg" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDEe7TbNp-KhjHC0CVHNSudcNZT3D-0WaGW0dDzRACsutb0iZRzqlN8NDu7GLy9dNS5a6kHWJJ1y848Erv972yIp7_v2tdjH7U6NzX2qeBQn2NxlZACp5cyYwBZ9lFtNzPg5QoQnnq3QFasVcqcOois3aBtNkFO_oE03GBuHe9ySN5AZWC-BvNKlSOxC1TmhE5gb6wXcnMRq3pzb6mKtBMW18nqecuzj93n6kPAdzV-I27vVF7ka4rgIHg694g-JGSQisOEkg73frI");'></div>
+</div>
+</div>
+<div class="bg-[var(--card)] rounded-xl shadow-sm border border-[var(--border)] p-4">
+<div class="flex items-start gap-4">
+<div class="flex-1 space-y-3">
+<div class="space-y-1">
+<p class="text-xs font-medium text-[var(--muted-foreground)]">Income Tax Dept.</p>
+<p class="text-base font-bold text-[var(--card-foreground)]">PAN Card</p>
+<p class="text-xs text-[var(--muted-foreground)]">Issued on 2018-08-22</p>
+</div>
+<button class="flex items-center justify-center rounded-full bg-[var(--primary)] text-[var(--primary-foreground)] h-10 px-6 text-sm font-medium">
+<span>View</span>
+</button>
+</div>
+<div class="w-24 h-16 bg-cover bg-center rounded-lg" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD7B-NaCpqQ9hiX8dE5SM-JCmg_aagEp7Mt6fU52pjMd8G6eElOCE7MLjAYwVQIuIreBe9Udd9aUEbphRkU1VIbVknhmVnyFBnYUNFSLlvA8XTLGnF04c1IXTeWTlRxAOm_jVtxqzQTaAkae18rqdo0QXzNk87w9K_p-V9pCzSODK9ZxEZuyfn9rSM3wZOrTGd7r58y0pemE8XIlTZ9-MKMa0Y21C-mip0BxvHlZ-scnd7RaGlCzBFY42yIgIcGyLOd3wuqMxaSk6c");'></div>
+</div>
+</div>
+<div class="bg-[var(--card)] rounded-xl shadow-sm border border-[var(--border)] p-4">
+<div class="flex items-start gap-4">
+<div class="flex-1 space-y-3">
+<div class="space-y-1">
+<p class="text-xs font-medium text-[var(--muted-foreground)]">Ministry of External Affairs</p>
+<p class="text-base font-bold text-[var(--card-foreground)]">Passport</p>
+<div class="flex items-center gap-1.5 text-xs text-red-500">
+<span class="material-symbols-outlined text-sm">error_outline</span>
+<span>Expires on 2028-03-10</span>
+</div>
+</div>
+<button class="flex items-center justify-center rounded-full bg-[var(--primary)] text-[var(--primary-foreground)] h-10 px-6 text-sm font-medium">
+<span>View</span>
+</button>
+</div>
+<div class="w-24 h-16 bg-cover bg-center rounded-lg" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAGetnPe7rlzecc0EoRWG7949BsadgQztW0QWu9IobZyJo7mhzIBiFcNIRD5RhxE7qi19-XNb2vI0AE73y1VSsRCtpyf9biHs_0IjHAB4obJEhnjIez6X8_MaZuwctY_M4FJ8yQEpdehusr0RFuP4QgsVa3iiYSsnNBSfZ3WE5e8aJiSohoh21ttbOVvCpSCbT4EvbxZOrADxkWtNaawUqIWHbnEpU5dXIzyoYnOuLFpV56w89GQq357R6rU95X6HfjuIpq1lNdibQ");'></div>
+</div>
+</div>
+<div class="bg-[var(--card)] rounded-xl shadow-sm border border-[var(--border)] p-4">
+<div class="flex items-start gap-4">
+<div class="flex-1 space-y-3">
+<div class="space-y-1">
+<p class="text-xs font-medium text-[var(--muted-foreground)]">Ministry of Road Transport</p>
+<p class="text-base font-bold text-[var(--card-foreground)]">Driving License</p>
+<div class="flex items-center gap-1.5 text-xs text-red-500">
+<span class="material-symbols-outlined text-sm">error_outline</span>
+<span>Expires on 2025-11-20</span>
+</div>
+</div>
+<button class="flex items-center justify-center rounded-full bg-[var(--primary)] text-[var(--primary-foreground)] h-10 px-6 text-sm font-medium">
+<span>View</span>
+</button>
+</div>
+<div class="w-24 h-16 bg-cover bg-center rounded-lg" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDoa8vIF0ypT22F8c-epJ3e2-xrOyAV8dFUuA6y4ry8LqrG_daHqXqOYyW6DDBrZJwoD3BksvT1MrUnIYqK2ohEajOFkf_LpTlnRqO8EFqqBNAa4UTZTVB80gx2V7uFSqx9jNDv36Y0HY3PFfCDtBmc-dDcoU_sN9e2L-Shf_FLReeejlp8_5SZuTtx4ZrORpR1pV4jqbnWW6K1ffdGs4s9vFTAlw72qke5U0pAC03gjmYh9vAgXZm1fNe8DmEsE4pRFrTeLln2p9Q");'></div>
+</div>
+</div>
+<div class="bg-[var(--card)] rounded-xl shadow-sm border border-[var(--border)] p-4">
+<div class="flex items-start gap-4">
+<div class="flex-1 space-y-3">
+<div class="space-y-1">
+<p class="text-xs font-medium text-[var(--muted-foreground)]">Dept. of Food &amp; Public Distribution</p>
+<p class="text-base font-bold text-[var(--card-foreground)]">Ration Card</p>
+<p class="text-xs text-[var(--muted-foreground)]">Issued on 2010-07-05</p>
+</div>
+<button class="flex items-center justify-center rounded-full bg-[var(--primary)] text-[var(--primary-foreground)] h-10 px-6 text-sm font-medium">
+<span>View</span>
+</button>
+</div>
+<div class="w-24 h-16 bg-cover bg-center rounded-lg" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAq7BRNlkN0nyoZ9JNfOswwsaLHtIMil8LcOXveJ8NReDS9iGgusSm-IW51MhPd3nEX4zCmhPe7T6lQ5g5Rxo49vBqlOla2oKOUl-bKXxqdBTSWQ6_8W1Xk372KfaLhE9ddH8cPHHLbjxwmxAndhjXw9zn6poMbhDJ_NdEYCh0m1TP-4fCZbG2hRz64Rg48v60UN2E3T6Z-MqLyOuAKZGU_D0j6ABKw-dKzz2MDayPD5BiKQ9qlHhkgP1x_esJlDvwmq0h09q8rlJg");'></div>
+</div>
+</div>
+<div class="bg-[var(--card)] rounded-xl shadow-sm border border-[var(--border)] p-4">
+<div class="flex items-start gap-4">
+<div class="flex-1 space-y-3">
+<div class="space-y-1">
+<p class="text-xs font-medium text-[var(--muted-foreground)]">CBSE</p>
+<p class="text-base font-bold text-[var(--card-foreground)]">Marksheet</p>
+<p class="text-xs text-[var(--muted-foreground)]">Issued on 2015-06-01</p>
+</div>
+<button class="flex items-center justify-center rounded-full bg-[var(--primary)] text-[var(--primary-foreground)] h-10 px-6 text-sm font-medium">
+<span>View</span>
+</button>
+</div>
+<div class="w-24 h-16 bg-cover bg-center rounded-lg" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDG8pLVuGkcbOltx-CRnAsCNqz52Vwqjf8Ref3ZjI6rbyO63pdp1HRQzTIbGExIh1lUPuAEonnjm091nsUZnUitE6WdIwBIhgOIbQWGz8FeHNqgbhihGEssGRRj9684XiyShDVUbLVVqm1xVweWJT9qElxvmtfELW1RXHNeqEUXmG3hPlI7x4ZBVp14bIXUsXuDPCcENC8DEJojCR1yMq32iKKOPFqCJajuR2BK0LTNgJxsbLbZxpA3oQs20XeFLZBEtIenLk7WFL8");'></div>
+</div>
+</div>
+</main>
+</div>
+<footer class="sticky bottom-0 z-10 bg-[var(--background)]/80 backdrop-blur-sm border-t border-[var(--border)]">
+<nav class="flex justify-around py-2 px-2">
+<a class="flex flex-col items-center justify-center gap-1 text-[var(--muted-foreground)] w-1/5" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-[var(--primary)] w-1/5 bg-[var(--primary)]/10 rounded-full py-1" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">description</span>
+<span class="text-xs font-bold">Documents</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-[var(--muted-foreground)] w-1/5" href="#">
+<span class="material-symbols-outlined">grid_view</span>
+<span class="text-xs font-medium">Services</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-[var(--muted-foreground)] w-1/5" href="#">
+<span class="material-symbols-outlined">campaign</span>
+<span class="text-xs font-medium">Complaints</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-[var(--muted-foreground)] w-1/5" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="text-xs font-medium">Payments</span>
+</a>
+</nav>
+</footer>
+</div>
+
+</body></html>
